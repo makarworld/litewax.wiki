@@ -1,5 +1,18 @@
-Welcome to the litewax wiki!
+## Описание
+`litewax` - библиотека, созданная для упрощения работы с **WAX** и подходит для всех EOS-подобных блокчейнов. Является дополнением официальной библиотеки [eospy](https://github.com/eosnewyork/eospy).
+ 
+### Основные преимущества: 
+- abigen для python.
+- Возможность быстрого создания любой транзакции с возможностью подписи с нескольких аккаунтов.
+- Выбор `payer'a` для оплаты CPU за транзакцию.
+- Возможность работать не только с приватными ключами, но и с аккаунтами [Wax Cloud Wallet](https://wallet.wax.io). 
+- Возможность оплаты некоторых транзакций, используя [AtomicHub](https://wax.atomichub.io) и [NeftyBlocks](https://neftyblocks.com).
 
-### Wiki:
- - #### [RU](https://github.com/makarworld/litewax/wiki/RU)
- - #### [EN](https://github.com/makarworld/litewax/wiki/EN)
+### Установка
+```bash
+pip install litewax
+```
+
+## Документация
+
+
