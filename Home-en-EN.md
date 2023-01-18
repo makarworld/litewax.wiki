@@ -1,4 +1,4 @@
-## Описание
+## Description
 `litewax` - library for iteracting with **WAX** and other EOS-type blockchains. It is an addition to the official library [eospy](https://github.com/eosnewyork/eospy).
  
 ### Main Advantages:
