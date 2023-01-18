@@ -1,3 +1,4 @@
-Welcome to the litewax wiki!
+## Welcome to the litewax wiki!
 
-[RU](https://github.com/makarworld/litewax/wiki/RU)
+### Languages:
+- [RU](https://github.com/makarworld/litewax/wiki/RU)
