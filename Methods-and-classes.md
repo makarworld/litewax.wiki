@@ -1,11 +1,11 @@
 # Содержание
-- [baseclients.py](https://github.com/makarworld/litewax/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B#file-baseclientspy-source)
-- - [BaseClient](https://github.com/makarworld/litewax/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B#class-litewaxbaseclientsbaseclient-node-str--source)
-- - [AnchorClient](https://github.com/makarworld/litewax/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B#class-litewaxbaseclientsanchorclient-private_key-str-node-str--source)
-- - [WCWClient](https://github.com/makarworld/litewax/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B#class-litewaxbaseclientswcwclient-cookie-str-node-str--source)
-- [clients.py](https://github.com/makarworld/litewax/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B#file-clientspy-source)
-- - [Client](https://github.com/makarworld/litewax/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B#class-litewaxclientsclient-node-str--source)
-- - [Transaction](https://github.com/makarworld/litewax/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B#class-litewaxclientstransaction-client-client-actions--source)
+- [baseclients.py](https://github.com/makarworld/litewax/wiki/Methods-and-classes#file-baseclientspy-source)
+- - [BaseClient](https://github.com/makarworld/litewax/wiki/Methods-and-classes#class-litewaxbaseclientsbaseclient-node-str--source)
+- - [AnchorClient](https://github.com/makarworld/litewax/wiki/Methods-and-classes#class-litewaxbaseclientsanchorclient-private_key-str-node-str--source)
+- - [WCWClient](https://github.com/makarworld/litewax/wiki/Methods-and-classes#class-litewaxbaseclientswcwclient-cookie-str-node-str--source)
+- [clients.py](https://github.com/makarworld/litewax/wiki/Methods-and-classes#file-clientspy-source)
+- - [Client](https://github.com/makarworld/litewax/wiki/Methods-and-classes#class-litewaxclientsclient-node-str--source)
+- - [Transaction](https://github.com/makarworld/litewax/wiki/Methods-and-classes#class-litewaxclientstransaction-client-client-actions--source)
 - - [MultiClient]
 - - [MultiTransaction]
 - [contract.py]
