@@ -8,15 +8,15 @@
 - - [Transaction](https://github.com/makarworld/litewax/wiki/Methods-and-classes#class-litewaxclientstransaction-client-client-actions--source)
 - - [MultiClient]
 - - [MultiTransaction]
-- [contract.py]
+- [contract.py](https://github.com/makarworld/litewax/wiki/Methods-and-classes#file-contractpy-source)
 - - [Contract]
-- [exceptions.py]
-- [nodes.py]
+- [exceptions.py](https://github.com/makarworld/litewax/wiki/Methods-and-classes#file-exceptionspy-source)
+- [nodes.py](https://github.com/makarworld/litewax/wiki/Methods-and-classes#file-nodespy-source)
 - - [Nodes]
-- [payers.py]
+- [payers.py](https://github.com/makarworld/litewax/wiki/Methods-and-classes#file-payerspy-source)
 - - [AtomicHub]
 - - [NeftyBlocks]
-- [types.py]
+- [types.py](https://github.com/makarworld/litewax/wiki/Methods-and-classes#file-typespy-source)
 - - [WAXPayer]
 - - [TransactionInfo]
 - [abigen.py]
