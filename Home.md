@@ -13,6 +13,6 @@
 pip install litewax
 ```
 
-## Документация
-
+## Контент
+- [Quick start](https://github.com/makarworld/litewax/wiki/Quick-start-(RU))
 
