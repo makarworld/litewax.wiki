@@ -6,8 +6,8 @@
 - [clients.py](https://github.com/makarworld/litewax/wiki/Methods-and-classes#file-clientspy-source)
 - - [Client](https://github.com/makarworld/litewax/wiki/Methods-and-classes#class-litewaxclientsclient-node-str--source)
 - - [Transaction](https://github.com/makarworld/litewax/wiki/Methods-and-classes#class-litewaxclientstransaction-client-client-actions--source)
-- - [MultiClient]
-- - [MultiTransaction]
+- - [MultiClient](https://github.com/makarworld/litewax/wiki/Methods-and-classes#class-litewaxclientsmulticlient-private_keys-list---cookies-list---clients-listclient---node-strhttpswaxgreymasscom--source)
+- - [MultiTransaction](https://github.com/makarworld/litewax/wiki/Methods-and-classes#class-litewaxclientsmultitransaction-client-client-actions--source)
 - [contract.py](https://github.com/makarworld/litewax/wiki/Methods-and-classes#file-contractpy-source)
 - - [Contract]
 - [exceptions.py](https://github.com/makarworld/litewax/wiki/Methods-and-classes#file-exceptionspy-source)
