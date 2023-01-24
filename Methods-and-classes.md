@@ -213,6 +213,98 @@ _Наследует `AnchorClient` или `WCWClient` в зависимости 
 
 ---
 
+## _class_ `litewax.clients.MultiClient( private_keys: list = [], cookies: list = [], clients: List[Client] = [], node: str='https://wax.greymass.com' )` [[source]](https://github.com/makarworld/litewax/blob/refactoring/litewax/clients.py#L355)
+> Мульти-клиент для взаимодействия с блокчейном. Принимает приватные ключи, куки и уже существующие объекты `Client`
+
+_Интерфейс схож с `Client`_
+
+**Параметры:** 
+
+**- `private_keys`: `Optional[List[str]]`** - Приватные ключи.
+
+**- `cookies`: `Optional[List[str]]`** - token_session с сайта `Wax Cloud Wallet`.
+
+**- `clients`: `Optional[List[Client]]`** - Объекты `Client`.
+
+**- `node`: `str`** - Ссылка на ноду, через которую клиент будет обращаться к блокчейну. По умолчанию 'https://wax.greymass.com'.
+
+### _func_ `change_node( node: str )` -> `None` [[source]](https://github.com/makarworld/litewax/blob/refactoring/litewax/baseclients.py#L426)
+> Смена ноды на всех клиентах.
+
+**Параметры:** 
+
+**- `node`: `str`** - Ссылка на ноду.
+
+### _func_ `sign( trx: bytearray, whitelist: List[str] = [], chain_id: str = "" )` -> `list` [[source]](https://github.com/makarworld/litewax/blob/refactoring/litewax/baseclients.py#L454)
+> Подпись транзакции с каждого аккаунта, который занесен в whitelist. Возвращает список сигнатур.
+
+**Параметры:**
+
+**- `trx`: `bytearray`** - Транзакция в виде списка байтов.
+
+**- `whitelist`: `List[str]`** - Список аккаунтов, с которых нужно подписать транзакцию.
+
+**- `chain_id`: `str`** - chaid_id. Если не указан, будет получен с блокчейна.
+
+### _func_ `Transaction( *actions )` -> `litewax.MultiTransaction` [[source]](https://github.com/makarworld/litewax/blob/refactoring/litewax/clients.py#L486)
+> Создание транзакции. Как аргументы перечисляются `Action's` которые были созданы с помощью функции `Contract`.
+
+**Параметры:** 
+
+**- `*actions`: `List[Action]`** - Список `Action` для добавления в транзакцию.
+
+### _property_ `clients`: `List[Client]`
+> Список клиентов.
+
+---
+
+## _class_ `litewax.clients.MultiTransaction( client: Client, *actions )` [[source]](https://github.com/makarworld/litewax/blob/refactoring/litewax/clients.py#L149)
+> Объект транзакции, используется для класса `MultiClient`.
+
+**Параметры:** 
+
+**- `client`: `MultiClient`** - Клиент от которого была создана транзакция.
+
+**- `*actions`: `List[Action]`** - Список `Action` для добавления в транзакцию.
+
+### _func_ `payer( payer: Union[Client, WAXPayer], permission: str = "active" )` -> `Union[MultiTransaction, AtomicHub, NeftyBlocks]` [[source]](https://github.com/makarworld/litewax/blob/refactoring/litewax/clients.py#L235)
+> Установить аккаунт для оплаты цпу. Может принимать `Client`, для оплаты со своего аккаунта или WAXPayer.ATOMICHUB, WAXPayer.NEFTYBLOCKS.
+
+**Параметры:** 
+
+**- `payer`: `Union[Client, WAXPayer]`** - Клиент для оплаты или WAXPayer.ATOMICHUB, WAXPayer.NEFTYBLOCKS.
+
+**- `permission`: `Optional[str]`** - permission кошелька с которого будет совершена оплата. Действует только если в payer передан объект `litewax.Client`.
+
+### _func_ `prepare_trx( chain_info: dict = {}, lib_info: dict = {}, expiration = 180 )` -> `litewax.types.TransactionInfo` [[source]](https://github.com/makarworld/litewax/blob/refactoring/litewax/clients.py#L274)
+> Подготовка транзакции для отправки. Возвращает сигнатуры и данные о транзакции.
+
+**Параметры:** 
+
+**- `chain_info`: `Optional[dict]`** - chain_info, полученный от блокчейна. Если не передан, то будет получен из блокчейна. Если отправляется много транзакций, имеет смысл получить эти данные 1 раз, вместо того чтобы получать при каждой отправке транзакции.
+
+**- `lib_info`: `Optional[dict]`** - lib_info, полученный от блокчейна. Если не передан, то будет получен из блокчейна. Если отправляется много транзакций, имеет смысл получить эти данные 1 раз, вместо того чтобы получать при каждой отправке транзакции.
+
+**- `expiration`: `Optional[int]`** - Время действия транзакции в секундах, по умолчанию 3 минуты.
+
+### _func_ `push( data: TransactionInfo = {}, expiration = 180 )` -> `dict` [[source]](https://github.com/makarworld/litewax/blob/refactoring/litewax/clients.py#L274)
+> Отправка транзакции.
+
+**Параметры:** 
+
+**- `data`: `Optional[TransactionInfo]`** - Данные полученные из функции `prepare_trx()`. Если не указаны будут получены новые. 
+
+**- `expiration`: `Optional[int]`** - Время действия транзакции в секундах, по умолчанию 3 минуты.
+
+### _property_ `client`: `MultiClient`
+> Клиент, от которого была создана транзакция.
+
+### _property_ `actions`: `List[Action]`
+> Список `Action's`, которые входят в транзакцию.
+
+---
+
+
 # _file_ `contract.py` [[source]](https://github.com/makarworld/litewax/blob/refactoring/litewax/contract.py)
 
 ---
