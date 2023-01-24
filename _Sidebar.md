@@ -1,10 +1,14 @@
 | [![EN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/makarworld/litewax/wiki/Home-en-EN) | [![RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/makarworld/litewax/wiki) |
 | :---: | :---: |
-| EN   | RU   |
+| EN Home   | RU Home  |
 
 ---
 
-## 👨‍🏫 BASE
-- Home
+## RU
+- [Home](https://github.com/makarworld/litewax/wiki)
+- [Quick start](https://github.com/makarworld/litewax/wiki/Quick-start-(RU))
+
+## EN
+- [Home](https://github.com/makarworld/litewax/wiki/Home-en-EN)
 
 
